@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Washing Service Centre</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f6f6f6;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation Bar */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 40px;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            transition: 0.3s;
+            z-index: 1000;
+        }
+
+        nav.scrolled {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 10px 40px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00eaff;
+            transform: scale(1.1);
+        }
+
+        /* Landing Section */
+        .landing {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+            text-shadow: 2px 2px 6px black;
+            animation: fadeIn 2s ease;
+        }
+
+        .landing h1 {
+            font-size: 60px;
+            margin: 0;
+            animation: slideDown 1.5s ease;
+        }
+
+        .landing p {
+            font-size: 22px;
+            margin-top: 15px;
+            animation: fadeIn 2.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-40px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .service-box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            transition: 0.3s ease;
+        }
+
+        .service-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .service-box img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .about-img {
+            width: 85%;
+            max-width: 900px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Contact */
+        .contact {
+            background: #e0e0e0;
+            padding: 70px 40px;
+            text-align: center;
+        }
+
+        footer {
+            background: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/808/808569.png" />
+            CleanPro Centre
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="landing" id="home">
+        <div>
+            <h1>Premium Washing Service Centre</h1>
+            <p>Advanced cleaning • Affordable pricing • Professional care</p>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+
+            <div class="service-box">
+                <img src="Car Getting a Full Car Wash.jpg" />
+                <h3>Full Car Wash</h3>
+                <p>Complete interior & exterior detailing for maximum shine.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="360_F_510429093_uHr0MJEqadxvEj4U9HwdCafaPx7ZaXA8.jpg" />
+                <h3>Bike Wash</h3>
+                <p>Deep cleaning and polishing for all types of bikes.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="landscaper-pressure-wash-final-scaled.jpg" />
+                <h3>Pressure Wash</h3>
+                <p>High-pressure deep cleaning for vehicles & outdoor areas.</p>
+            </div>
+
+            <div class="service-box">
+                <img src="Professional-oven-cleaning-UK-edited.png" />
+                <h3>Appliance Cleaning</h3>
+                <p>Washing machine, fridge, AC & home appliances service.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>We offer advanced washing services using modern equipment and professional cleaners.</p>
+        <img class="about-img" src="https://images.unsplash.com/photo-1581578017425-dfdb4256c0e5" />
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>📞 +91 98765 43210</p>
+        <p>📍 Bangalore City Center</p>
+        <p>⏳ 9 AM - 8 PM</p>
+    </section>
+
+    <footer>
+        © 2025 CleanPro Washing Service Centre | All Rights Reserved
+    </footer>
+
+    <script>
+        window.addEventListener("scroll", function () {
+            const nav = document.getElementById("navbar");
+            if (window.scrollY > 50) nav.classList.add("scrolled");
+            else nav.classList.remove("scrolled");
+        });
+    </script>
+
+</body>
+
+</html>
